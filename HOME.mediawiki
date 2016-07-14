@@ -1,0 +1,3 @@
+Welcome to the voting-machine wiki!
+
+this program will give you logic for how implement java in real world
